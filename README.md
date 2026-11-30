@@ -24,7 +24,6 @@ Meu objetivo é continuar evoluindo tecnicamente, construir projetos cada vez ma
 
 - Java
 - JavaScript
-- TypeScript
 - SQL
 - HTML5
 - CSS3
